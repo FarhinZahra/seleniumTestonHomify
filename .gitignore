@@ -1,0 +1,28 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+
+# Pytest cache
+.pytest_cache/
+
+# Editor and OS files
+.DS_Store
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Secrets
+.env
+
+# Selenium screenshot outputs
+*.png
+
+# other
+*.tmp
